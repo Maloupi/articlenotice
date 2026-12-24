@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_ARTICLENOTICE</name>
+    <author>Maloupi</author>
+    <creationDate>2026-10-18</creationDate>
+    <packagename>articlenotice</packagename>
+    <version>1.0.0</version>
+    <php_minimum>8.1.0</php_minimum>
+    <url>https://github.com/Maloupi/articlenotice</url>
+    <license>GNU GPL v3 or later</license>
+    <description>PLG_SYSTEM_ARTICLENOTICE_XML_DESCRIPTION</description>
+
+    <namespace path="src">Joomla\Plugin\System\Articlenotice</namespace>
+
+    <files>
+        <folder plugin="articlenotice">services</folder>
+        <folder>src</folder>
+        <folder>sql</folder>
+        <folder>language</folder>
+        <filename>.htaccess</filename>
+        <filename>web.config</filename>
+    </files>
+
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+            <file driver="pgsql" charset="utf8">sql/install.postgresql.utf8.sql</file>
+        </sql>
+    </install>
+
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+            <file driver="pgsql" charset="utf8">sql/uninstall.postgresql.utf8.sql</file>
+        </sql>
+    </uninstall>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="default_subscription"
+                    type="radio"
+                    label="PLG_SYSTEM_ARTICLENOTICE_FIELD_DEFAULT_SUBSCRIPTION_LABEL"
+                    description="PLG_SYSTEM_ARTICLENOTICE_FIELD_DEFAULT_SUBSCRIPTION_DESC"
+                    default="1"
+                    filter="integer"
+                    layout="joomla.form.field.radio.switcher"
+                >
+					<option value="0">PLG_SYSTEM_ARTICLENOTICE_OPTION_NOT_SUBSCRIBED</option>
+                    <option value="1">PLG_SYSTEM_ARTICLENOTICE_OPTION_SUBSCRIBED</option>
+                </field>
+                <field
+                    name="categories"
+                    type="category"
+                    extension="com_content"
+                    multiple="true"
+                    label="PLG_SYSTEM_ARTICLENOTICE_FIELD_CATEGORIES_LABEL"
+                    description="PLG_SYSTEM_ARTICLENOTICE_FIELD_CATEGORIES_DESC"
+                />
+            </fieldset>
+        </fields>
+    </config>
+
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_system_articlenotice.sys.ini</language>
+        <language tag="en-GB">en-GB/plg_system_articlenotice.ini</language>
+        <language tag="fr-FR">fr-FR/plg_system_articlenotice.sys.ini</language>
+        <language tag="fr-FR">fr-FR/plg_system_articlenotice.ini</language>
+        <language tag="de-DE">de-DE/plg_system_articlenotice.sys.ini</language>
+        <language tag="de-DE">de-DE/plg_system_articlenotice.ini</language>
+        <language tag="es-ES">es-ES/plg_system_articlenotice.sys.ini</language>
+        <language tag="es-ES">es-ES/plg_system_articlenotice.ini</language>
+        <language tag="pt-PT">pt-PT/plg_system_articlenotice.sys.ini</language>
+        <language tag="pt-PT">pt-PT/plg_system_articlenotice.ini</language>
+        <language tag="it-IT">it-IT/plg_system_articlenotice.sys.ini</language>
+        <language tag="it-IT">it-IT/plg_system_articlenotice.ini</language>
+    </languages>
+</extension>

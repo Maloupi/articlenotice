@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+    <name>PKG_ARTICLENOTICE</name>
+    <author>Maloupi</author>
+    <creationDate>2026-10-18</creationDate>
+    <packagename>articlenotice</packagename>
+    <version>1.0.0</version>
+    <php_minimum>8.1.0</php_minimum>
+    <url>https://github.com/Maloupi/articlenotice</url>
+    <license>GNU GPL v3 or later</license>
+    <description>PKG_ARTICLENOTICE_XML_DESCRIPTION</description>
+
+    <files>
+        <file type="plugin" id="articlenotice" group="system">plg_system_articlenotice.zip</file>
+        <file type="plugin" id="articlenotice" group="user">plg_user_articlenotice.zip</file>
+    </files>
+
+    <languages folder="language">
+        <language tag="en-GB">en-GB/pkg_articlenotice.sys.ini</language>
+        <language tag="fr-FR">fr-FR/pkg_articlenotice.sys.ini</language>
+        <language tag="de-DE">de-DE/pkg_articlenotice.sys.ini</language>
+        <language tag="es-ES">es-ES/pkg_articlenotice.sys.ini</language>
+        <language tag="pt-PT">pt-PT/pkg_articlenotice.sys.ini</language>
+        <language tag="it-IT">it-IT/pkg_articlenotice.sys.ini</language>
+    </languages>
+</extension>

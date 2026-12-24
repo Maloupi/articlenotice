@@ -1,0 +1,11 @@
+#Dossiers et fichiers à ignorer
+#https://git-scm.com/docs/gitignore
+
+/nbproject/**/*
+/log/**/*
+!/log/.htaccess
+!/log/index.html
+*.log
+*.bak
+*.zip
+cacert.pem

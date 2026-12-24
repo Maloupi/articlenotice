@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="user" method="upgrade">
+    <name>PLG_USER_ARTICLENOTICE</name>
+    <author>Maloupi</author>
+    <creationDate>2026-10-18</creationDate>
+    <packagename>articlenotice</packagename>
+    <version>1.0.0</version>
+    <php_minimum>8.1.0</php_minimum>
+    <url>https://github.com/Maloupi/articlenotice</url>
+    <license>GNU GPL v3 or later</license>
+    <description>PLG_USER_ARTICLENOTICE_XML_DESCRIPTION</description>
+
+    <namespace path="src">Joomla\Plugin\User\Articlenotice</namespace>
+
+    <files>
+        <folder plugin="articlenotice">services</folder>
+        <folder>src</folder>
+        <folder>forms</folder>
+        <folder>language</folder>
+        <filename>.htaccess</filename>
+        <filename>web.config</filename>
+    </files>
+
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_user_articlenotice.sys.ini</language>
+        <language tag="en-GB">en-GB/plg_user_articlenotice.ini</language>
+        <language tag="fr-FR">fr-FR/plg_user_articlenotice.sys.ini</language>
+        <language tag="fr-FR">fr-FR/plg_user_articlenotice.ini</language>
+        <language tag="de-DE">de-DE/plg_user_articlenotice.sys.ini</language>
+        <language tag="de-DE">de-DE/plg_user_articlenotice.ini</language>
+        <language tag="es-ES">es-ES/plg_user_articlenotice.sys.ini</language>
+        <language tag="es-ES">es-ES/plg_user_articlenotice.ini</language>
+        <language tag="pt-PT">pt-PT/plg_user_articlenotice.sys.ini</language>
+        <language tag="pt-PT">pt-PT/plg_user_articlenotice.ini</language>
+        <language tag="it-IT">it-IT/plg_user_articlenotice.sys.ini</language>
+        <language tag="it-IT">it-IT/plg_user_articlenotice.ini</language>
+    </languages>
+</extension>
