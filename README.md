@@ -46,16 +46,26 @@ user's profile, ensuring that no further notifications are sent to that account.
 ## Installation
 
 Go to the menu System > Extensions
+
 Click the "Install Extensions" button
+
 Select the zip package from your computer
+
 Joomla will install the "Notifications for new articles" user plugin
 and the "Notifications for new articles" system plugin
+
 Click the "Manage Extensions" button
+
 Filter the displayed extensions by entering "Notifications for new articles"
+
 Enable both "Notifications for new articles" plugins
+
 Go to the menu System > Plugins
+
 Click on the "Notifications for new articles" system plugin
+
 Select the categories to monitor and save your changes
+
 If none are selected, all of them are monitored
 
 ## Database
@@ -70,6 +80,9 @@ depending on the active driver.
 ## Creating the package
 
 Compress the plg_system_articlenotice folder into a zip file
+
 Compress the plg_user_articlenotice folder into a zip file
+
 Place both zip files into the pkg_articlenotice folder
+
 Compress the pkg_articlenotice folder into a zip file
