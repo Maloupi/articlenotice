@@ -1,6 +1,12 @@
 ArticleNotice
 =============
 
+ArticleNotice is a Joomla plugin that automatically sends email notifications to
+registered users whenever a new article is published. Each notification includes
+a link to read the full article and a secure, personalized unsubscribe link,
+allowing users to easily opt out of future notifications without logging into
+the website.
+
 Content
 -------
 - plg_system_articlenotice: sends notifications upon publication.
